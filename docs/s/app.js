@@ -564,7 +564,7 @@ function bindEvents() {
     document.getElementById('view-gallery').className = 'view-active';
   });
   document.getElementById('btn-upload').addEventListener('click', () => {
-    if (window.SS_resetUpload) window.SS_resetUpload();
+    if (window.SS_reopenOrReset) window.SS_reopenOrReset();
     document.getElementById('upload-modal').classList.remove('hidden');
   });
   document.getElementById('btn-download').addEventListener('click', downloadResult);
